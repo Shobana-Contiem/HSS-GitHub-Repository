@@ -222,6 +222,7 @@
       <Attributes>
         <Assembly key="community_showPrivate" valuetype="boolean">True</Assembly>
         <Assembly key="community_showPublic" valuetype="boolean">True</Assembly>
+        <Assembly key="scrollPosition" valuetype="integer">0</Assembly>
       </Attributes>
     </TopicEditorState>
   </TopicsProjectPlugin>
@@ -345,7 +346,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootAssemblyName></RootAssemblyName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -401,7 +402,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -443,7 +444,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -491,7 +492,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -530,14 +531,14 @@
         </DiagramSettings>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <IncludeMemberIndexKeywords>false</IncludeMemberIndexKeywords>
         <GroupExamples>false</GroupExamples>
         <ColorizeSyntax>true</ColorizeSyntax>
       </Com>
       <Database>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeSqlServerSystemObjects>false</IncludeSqlServerSystemObjects>
         <IncludeSourceForViews>true</IncludeSourceForViews>
         <IncludeSourceForTriggers>true</IncludeSourceForTriggers>
@@ -555,7 +556,7 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -588,7 +589,7 @@
         <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -615,7 +616,7 @@
         <IsHelp3SigningEnabled>false</IsHelp3SigningEnabled>
         <IsHelp3ValidationEnabled>false</IsHelp3ValidationEnabled>
         <IsHelp3KeywordsEnabled>false</IsHelp3KeywordsEnabled>
-        <BrowserHelpTemplateName>2012 Style</BrowserHelpTemplateName>
+        <BrowserHelpTemplateName>Classic</BrowserHelpTemplateName>
         <IsCustomHtmlHelpWindowSettings>false</IsCustomHtmlHelpWindowSettings>
         <CustomHtmlHelpWindowSettings>
           <IsExpandVisible>true</IsExpandVisible>
@@ -679,7 +680,7 @@
       </RuleEngine>
       <ShortFileNames GenerateShortFileNames="false" />
       <TopicsProjectProfilePlugin>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <AutoGenerateTopicIndexEntries>false</AutoGenerateTopicIndexEntries>
         <AutoGenerateCategoryIndexEntries>false</AutoGenerateCategoryIndexEntries>
@@ -809,7 +810,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootAssemblyName></RootAssemblyName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -865,7 +866,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -907,7 +908,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -955,7 +956,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -994,14 +995,14 @@
         </DiagramSettings>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <IncludeMemberIndexKeywords>false</IncludeMemberIndexKeywords>
         <GroupExamples>false</GroupExamples>
         <ColorizeSyntax>true</ColorizeSyntax>
       </Com>
       <Database>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeSqlServerSystemObjects>false</IncludeSqlServerSystemObjects>
         <IncludeSourceForViews>true</IncludeSourceForViews>
         <IncludeSourceForTriggers>true</IncludeSourceForTriggers>
@@ -1019,7 +1020,7 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -1052,7 +1053,7 @@
         <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -1143,7 +1144,7 @@
       </RuleEngine>
       <ShortFileNames GenerateShortFileNames="false" />
       <TopicsProjectProfilePlugin>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <AutoGenerateTopicIndexEntries>false</AutoGenerateTopicIndexEntries>
         <AutoGenerateCategoryIndexEntries>false</AutoGenerateCategoryIndexEntries>
@@ -1225,9 +1226,9 @@
         <ContentMarginTop>110</ContentMarginTop>
         <ContentMarginBottom>80</ContentMarginBottom>
         <HeaderContentEven></HeaderContentEven>
-        <HeaderContentOdd>&lt;div class="header"&gt;&lt;div class="booklettitle"&gt;%%BookletTitle%%&lt;/div&gt;&lt;div class="pagenumber"&gt;&lt;a href="http://pagenumber"&gt;&amp;nbsp;&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</HeaderContentOdd>
+        <HeaderContentOdd>&lt;div class="i-header"&gt;&lt;div class="i-booklet-title"&gt;%%BookletTitle%%&lt;/div&gt;&lt;div class="i-page-number"&gt;&lt;a href="http://pagenumber"&gt;&amp;nbsp;&lt;/a&gt;&lt;/div&gt;&lt;/div&gt;</HeaderContentOdd>
         <FooterContentEven></FooterContentEven>
-        <FooterContentOdd>&lt;div class="footer"&gt;&lt;div class="footercontent"&gt;%%footercontent%%&lt;/div&gt;&lt;/div&gt;</FooterContentOdd>
+        <FooterContentOdd>&lt;div class="i-footer"&gt;&lt;div class="i-footer-content"&gt;%%footercontent%%&lt;/div&gt;&lt;/div&gt;</FooterContentOdd>
         <HeaderFooterMarginLeft>0</HeaderFooterMarginLeft>
         <HeaderFooterMarginRight>0</HeaderFooterMarginRight>
         <FooterMarginBottom>0</FooterMarginBottom>
@@ -1356,7 +1357,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootAssemblyName></RootAssemblyName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -1412,7 +1413,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -1454,7 +1455,7 @@
         </DiagramSettings>
         <RootComponentName></RootComponentName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -1502,7 +1503,7 @@
         <GenericIndicator>ArgumentsInBrackets</GenericIndicator>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <ExcludeAllFriendTypes>true</ExcludeAllFriendTypes>
         <ExcludeAllProtectedTypes>false</ExcludeAllProtectedTypes>
@@ -1541,14 +1542,14 @@
         </DiagramSettings>
         <RootProjectName></RootProjectName>
         <IncludeConstructorsOnAbstractTypes>false</IncludeConstructorsOnAbstractTypes>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <ExcludeAllPrivateTypes>true</ExcludeAllPrivateTypes>
         <IncludeMemberIndexKeywords>false</IncludeMemberIndexKeywords>
         <GroupExamples>false</GroupExamples>
         <ColorizeSyntax>true</ColorizeSyntax>
       </Com>
       <Database>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <IncludeSqlServerSystemObjects>false</IncludeSqlServerSystemObjects>
         <IncludeSourceForViews>true</IncludeSourceForViews>
         <IncludeSourceForTriggers>true</IncludeSourceForTriggers>
@@ -1566,7 +1567,7 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -1599,7 +1600,7 @@
         <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
-        <TemplateName>2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <SourceContentUsage>Merge</SourceContentUsage>
         <UseSourceContent>true</UseSourceContent>
@@ -1676,7 +1677,7 @@
       </RuleEngine>
       <ShortFileNames GenerateShortFileNames="false" />
       <TopicsProjectProfilePlugin>
-        <TemplateName>Booklet 2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
         <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
         <AutoGenerateTopicIndexEntries>true</AutoGenerateTopicIndexEntries>
         <AutoGenerateCategoryIndexEntries>true</AutoGenerateCategoryIndexEntries>
@@ -1686,7 +1687,7 @@
         <IsAnchorParsingEnabled>false</IsAnchorParsingEnabled>
       </TopicsProjectProfilePlugin>
       <BookletsProjectProfilePlugin>
-        <TemplateName>Booklet 2012 Style</TemplateName>
+        <TemplateName>Booklet Classic</TemplateName>
       </BookletsProjectProfilePlugin>
       <WidgetsProjectProfilePlugin>
         <IsIncludeInThisTopicWidgetEnabled>false</IsIncludeInThisTopicWidgetEnabled>
