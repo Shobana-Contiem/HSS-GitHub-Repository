@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SourceControlConnection>
   <Provider>GIT</Provider>
-  <RemoteMoniker>../$/</RemoteMoniker>
+  <RemoteMoniker>$/</RemoteMoniker>
   <ProviderProperties>
     <Branch>main</Branch>
     <ServerUrl>https://github.com/Shobana-Contiem/HSS-GitHub-Repository</ServerUrl>
@@ -10,7 +10,7 @@
     <AuthorEmail>shobana@contiem.com</AuthorEmail>
     <AuthorName>Shobana Anbu</AuthorName>
     <UserName></UserName>
-    <Password>SFMyAEANAwASqA47kCd7zbSfvAjZSxc/vXQCGRo9mKDHvQB9nknN4A0QGaWiFczUHddbzM7kA0L5wkfCrkgd0ix3sBeyzthzsP1ST2kfU7Tpf9QCTXKYEqwnfN4prqjq8fjCUeZo3TAgU48kva9k8pDTvKy/y9tIrcCsnwzUwM5a1KBcQTijvnCJ4xmq2/pe3IqF+7hi3EKGvYwM7DJi+qjf06fv2qrPKgMddbRoxAU74eUw4OcDXjiztME43USwckHeq4l2O5g=</Password>
+    <Password></Password>
     <SupplyUserCredentials>false</SupplyUserCredentials>
   </ProviderProperties>
 </SourceControlConnection>
