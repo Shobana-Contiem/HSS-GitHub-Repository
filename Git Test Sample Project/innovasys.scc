@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SourceControlConnection>
+  <Provider>GIT</Provider>
+  <RemoteMoniker>../$/</RemoteMoniker>
+  <ProviderProperties>
+    <Branch>main</Branch>
+    <ServerUrl>https://github.com/Shobana-Contiem/HSS-GitHub-Repository</ServerUrl>
+    <RepositoryFolder>C:\Program Files\Contiem\HelpStudio Suite\GitHub-Repository</RepositoryFolder>
+    <RepositoryDirectoryInfo>C:\Program Files\Contiem\HelpStudio Suite\GitHub-Repository</RepositoryDirectoryInfo>
+    <AuthorEmail>shobana@contiem.com</AuthorEmail>
+    <AuthorName>Shobana Anbu</AuthorName>
+    <UserName></UserName>
+    <Password>SFMyAEANAwAHeosp23mZfqjo+knoMUg2PaWqVsZCX1QYN2MQbAt8y0thf+i1482tb036brMpj7Pc6dPi/ByYPOxdYE/3/ajamgO2HtB3jziF09OFjxoqK8r2deMQ62PINt4NMpmySeTG5yYDG3ghsd9oYePVSshpBE1Ba7tJVtO+9h/TmGb5YUppE51BYe4syCPl6uwFSzhh3s1FOe3qyq+w0a952rypUohMq0HFHo3SSMi6R7QwrwLKE7VL06Dkz6hjYmHC8aA=</Password>
+    <SupplyUserCredentials>false</SupplyUserCredentials>
+  </ProviderProperties>
+</SourceControlConnection>

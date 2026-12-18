@@ -1,5 +1,5 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
-<DocumentXProject Id="c3828dc4-534f-4070-988a-25331e27d521" Version="2011.1">
+<DocumentXProject Id="c3828dc4-534f-4070-988a-25331e27d521" Version="2018.1">
   <Features>
     <Feature>Booklets</Feature>
   </Features>
@@ -24,7 +24,11 @@
   <ComProjectPlugin />
   <AjaxProjectPlugin />
   <JavaProjectPlugin />
-  <DotNetAssemblies />
+  <DotNetAssemblies>
+    <ReferencePaths>
+      <IsDirty>false</IsDirty>
+    </ReferencePaths>
+  </DotNetAssemblies>
   <DatabaseProjectPlugin>
     <Databases />
   </DatabaseProjectPlugin>
@@ -86,7 +90,7 @@
       <Name />
       <Description />
       <RootNodes>
-        <TocNode IsHeaderVisible="false" IsFooterVisible="false" Name="" Id="7d0b2dea-ce28-42ad-abb6-0ad97118c454" IconIndex="-1" IsNew="false" Target="" DependsOnItemTypeName="" DependsOnItemTypeFilter="" DependsOnMinimumCount="0" DependsOnStillProcessChildNodes="false" BuildFlags="" NodeType="BOOKLETCOVERPAGE">
+        <TocNode IsHeaderVisible="false" IsFooterVisible="false" IsFullPage="false" IsIncludedInTableOfContents="false" AssignEntryNumber="false" Name="" Id="7d0b2dea-ce28-42ad-abb6-0ad97118c454" IconIndex="-1" IsNew="false" Target="" DependsOnItemTypeName="" DependsOnItemTypeFilter="" DependsOnMinimumCount="0" DependsOnStillProcessChildNodes="false" BuildFlags="" NodeType="BOOKLETCOVERPAGE">
           <CaptionTemplate />
           <ChildNodes />
           <TargetItemId>{488C8E6E-E0D3-4ACC-8A18-657DD4CBA028}</TargetItemId>
@@ -386,10 +390,11 @@
         <Caption>(Un-categorized)</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{FCA35EF0-D6B6-4A6A-A28D-E96C253F2CD6}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:42:39Z" PageTypeName="" AutoIndex="true" HelpContextIds="1" Name="default" BuildFlags="">
+          <Topic Id="{FCA35EF0-D6B6-4A6A-A28D-E96C253F2CD6}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:42:39Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="1" Name="default" BuildFlags="">
             <Title m="2007-10-10T20:46:45Z">Welcome to Innovasys RealWorld</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-11T16:42:39Z">&lt;P&gt;RealWorld is a sample application built as a demonstration of HelpStudio functionality, including context sensitive help and dynamic help.&lt;/P&gt;
@@ -424,42 +429,43 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{CAE31013-A6D1-4469-B660-80C4BF0710FB}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{AD5633A8-BE77-4C63-9384-FD7B2C3B328A}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{CAE31013-A6D1-4469-B660-80C4BF0710FB}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{AD5633A8-BE77-4C63-9384-FD7B2C3B328A}">
                 <Title m="2007-10-10T20:46:45Z" />
                 <Category m="2007-10-10T20:46:45Z" />
               </TopicLink>
-              <TopicLink Id="{56BE1ABB-C4AD-405B-8B27-29CF6B947F2A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{56BE1ABB-C4AD-405B-8B27-29CF6B947F2A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}">
                 <Title m="2007-10-10T20:46:45Z" />
                 <Category m="2007-10-10T21:06:10Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{2BB095C9-5C1E-4D2D-B6D0-27044CBA7B33}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{2BB095C9-5C1E-4D2D-B6D0-27044CBA7B33}">
                 <Keyword m="2007-10-10T20:46:45Z">Welcome</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{9F012E8D-25E7-49BC-A1A3-1F0407FC3787}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{9F012E8D-25E7-49BC-A1A3-1F0407FC3787}">
                 <Keyword m="2007-10-10T20:46:45Z">Concept application</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{B8BDC7A5-13D1-4AB0-A61D-46ECF9C02C53}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B8BDC7A5-13D1-4AB0-A61D-46ECF9C02C53}">
                 <Keyword m="2007-10-10T20:46:45Z">RealWorld</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{031C3BD9-D3CD-4A77-8A1A-91CD80163242}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{031C3BD9-D3CD-4A77-8A1A-91CD80163242}">
                 <Keyword m="2007-10-10T20:46:45Z">Innovasys</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{F14D9708-0561-4ADE-B961-4B121107BE78}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{F14D9708-0561-4ADE-B961-4B121107BE78}">
                 <Keyword m="2007-10-10T20:46:45Z">ActiveX</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{ACDA2771-2DB9-4BD9-8D0B-727C7CA815D4}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{ACDA2771-2DB9-4BD9-8D0B-727C7CA815D4}">
                 <Keyword m="2007-10-10T20:46:45Z">Component</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{AD5633A8-BE77-4C63-9384-FD7B2C3B328A}" Status="In Progress" CreatedOn="2004-09-07T00:00:00Z" ModifiedOn="2012-07-05T11:59:08.6144952Z" PageTypeName="" AutoIndex="true" HelpContextIds="2" Name="userinterface" BuildFlags="">
+          <Topic Id="{AD5633A8-BE77-4C63-9384-FD7B2C3B328A}" Status="In Progress" CreatedOn="2004-09-07T00:00:00Z" ModifiedOn="2012-07-05T11:59:08.6144952Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="2" Name="userinterface" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The RealWorld User Interface</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2012-07-05T11:59:08.6144952Z">&lt;P&gt;The RealWorld user interface consists of several areas, outlined below:&lt;/P&gt;&lt;innovasys:widget type="Dynamic Image" layout="block"&gt;&lt;innovasys:widgetproperty layout="inline" name="ImageTitle"&gt;RealWorld User Interface Areas&lt;/innovasys:widgetproperty&gt; &lt;innovasys:widgetproperty layout="inline" name="thumbnailurl"&gt;Images/RealWorld_markedup_thumb.png&lt;/innovasys:widgetproperty&gt;&lt;/innovasys:widget&gt;
@@ -490,29 +496,30 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{C522F9A9-3B33-4AEE-A6E6-648C37D93E89}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{C522F9A9-3B33-4AEE-A6E6-648C37D93E89}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{C5FA115A-8084-40D3-8ABA-28C516DF27D8}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{C5FA115A-8084-40D3-8ABA-28C516DF27D8}">
                 <Keyword m="2007-10-10T21:04:29Z">User Interface</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{0391EC96-F2CF-424C-B930-39C5D91D190F}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{0391EC96-F2CF-424C-B930-39C5D91D190F}">
                 <Keyword m="2007-10-10T21:04:29Z">Map</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{57D5AC0B-DF52-4F3A-96DE-56BCF86AF5D3}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{57D5AC0B-DF52-4F3A-96DE-56BCF86AF5D3}">
                 <Keyword m="2007-10-10T21:04:29Z">Overview</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{488C8E6E-E0D3-4ACC-8A18-657DD4CBA028}" Status="In Progress" CreatedOn="2004-09-28T00:00:00Z" ModifiedOn="2010-11-03T11:18:03.2163945Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="bookletcoverpage" BuildFlags="{46CEF21D-3301-4517-A875-A0906828390E}">
+          <Topic Id="{488C8E6E-E0D3-4ACC-8A18-657DD4CBA028}" Status="In Progress" CreatedOn="2004-09-28T00:00:00Z" ModifiedOn="2010-11-03T11:18:03.2163945Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="bookletcoverpage" BuildFlags="{46CEF21D-3301-4517-A875-A0906828390E}">
             <Title m="2007-10-10T21:04:29Z">Innovasys RealWorld Sample Booklet</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;P&gt;This booklet provides a brief introduction to the Innovasys Real World sample application.&lt;/P&gt;</Content>
@@ -529,10 +536,11 @@
         <Caption m="2007-10-10T21:04:29Z">Getting Started</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}" Status="In Progress" CreatedOn="2004-08-25T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="OpenViews" BuildFlags="">
+          <Topic Id="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}" Status="In Progress" CreatedOn="2004-08-25T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="OpenViews" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Opening Views</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:13Z">&lt;P&gt;RealWorld has several core views and a basic browser interface. All core features can be accessed by the Shortcuts window displayed on the left hand side of the RealWorld user interface.&lt;/P&gt;
@@ -549,48 +557,48 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{37C7FE43-671A-4C37-8941-99F99F7DD635}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{632AE989-92D6-4262-8E4E-04719B74E56F}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{37C7FE43-671A-4C37-8941-99F99F7DD635}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{632AE989-92D6-4262-8E4E-04719B74E56F}">
                 <Title m="2007-10-10T21:04:29Z">Customers</Title>
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
-              <TopicLink Id="{CA636143-7958-491F-A073-229B9305F4C5}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{A23C21A0-B6B5-45BC-A7E1-DC16E7E297F8}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{CA636143-7958-491F-A073-229B9305F4C5}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{A23C21A0-B6B5-45BC-A7E1-DC16E7E297F8}">
                 <Title m="2007-10-10T21:04:29Z">Employees</Title>
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
-              <TopicLink Id="{ABBD8F99-5DEA-44B0-A9D9-159E4355423A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{774892BC-9709-4A4B-A395-D166C7C67C48}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{ABBD8F99-5DEA-44B0-A9D9-159E4355423A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{774892BC-9709-4A4B-A395-D166C7C67C48}">
                 <Title m="2007-10-10T21:04:29Z">Products</Title>
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
-              <TopicLink Id="{AE613F6B-169D-4D95-ADA7-D570529D82C4}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{E574023B-3100-4C41-B2C9-5ECA6C1A2FA0}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{AE613F6B-169D-4D95-ADA7-D570529D82C4}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{E574023B-3100-4C41-B2C9-5ECA6C1A2FA0}">
                 <Title m="2007-10-10T21:04:29Z">Suppliers</Title>
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
-              <TopicLink Id="{62EC8C30-524E-4466-8BFB-4134760BCB32}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{7874FD30-1AF0-4AD7-B339-3AD2AFC824E9}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{62EC8C30-524E-4466-8BFB-4134760BCB32}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{7874FD30-1AF0-4AD7-B339-3AD2AFC824E9}">
                 <Title m="2007-10-10T21:04:29Z">Orders</Title>
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
-              <TopicLink Id="{6446F7EC-61B3-4DC5-955A-13C3AF6220A2}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{DEB63660-4D59-4979-9A84-5600774470EC}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{6446F7EC-61B3-4DC5-955A-13C3AF6220A2}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{DEB63660-4D59-4979-9A84-5600774470EC}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:13Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{70D907AD-BAF8-47F0-AC01-3239A9DF3E8F}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{70D907AD-BAF8-47F0-AC01-3239A9DF3E8F}">
                 <Keyword m="2007-10-10T21:04:29Z">View</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{272FBE4C-7AAF-4161-A1BF-438C7AF57EA7}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{272FBE4C-7AAF-4161-A1BF-438C7AF57EA7}">
                 <Keyword m="2007-10-10T21:04:29Z">RealWorld</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{69FF412E-B2BF-42FC-A985-988D8C181A07}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{69FF412E-B2BF-42FC-A985-988D8C181A07}">
                 <Keyword m="2007-10-10T21:04:29Z">Window</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{72DA5D49-FF98-488A-8C94-0906FD2218B5}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{72DA5D49-FF98-488A-8C94-0906FD2218B5}">
                 <Keyword m="2007-10-10T21:04:29Z">List</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{229F7400-786B-4D3C-9F3A-8E6E3B8188A4}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{229F7400-786B-4D3C-9F3A-8E6E3B8188A4}">
                 <Keyword m="2007-10-10T21:04:29Z">Opening a view</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{7F666EFF-37B9-4991-A5D5-7D09DEA91C28}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{7F666EFF-37B9-4991-A5D5-7D09DEA91C28}">
                 <Keyword m="2007-10-10T21:04:29Z">Displaying a list of open windows</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -608,10 +616,11 @@
         <Caption m="2007-10-10T21:04:29Z">Reference</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{AD73B7BE-39AA-4150-89B5-0B516495D172}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-10T21:13:07Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CommandReference" BuildFlags="">
+          <Topic Id="{AD73B7BE-39AA-4150-89B5-0B516495D172}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-10T21:13:07Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CommandReference" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">CommandBar Reference</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:13:07Z">&lt;TABLE class=CommandReference style="WIDTH: auto" cellSpacing=2 cellPadding=2&gt;
@@ -663,26 +672,27 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{145FDE19-401B-4A69-95C9-738BA036BD7A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CB0624ED-FF3B-44D2-9201-AB59A348340F}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{145FDE19-401B-4A69-95C9-738BA036BD7A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CB0624ED-FF3B-44D2-9201-AB59A348340F}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{A5C7EFE1-E121-4C2C-9A33-6B60FBBD7657}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{A5C7EFE1-E121-4C2C-9A33-6B60FBBD7657}">
                 <Keyword m="2007-10-10T21:04:29Z">Command</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{FF57D9AD-C618-4D00-945D-70EBAEF96C59}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{FF57D9AD-C618-4D00-945D-70EBAEF96C59}">
                 <Keyword m="2007-10-10T21:04:29Z">Reference</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{CB0624ED-FF3B-44D2-9201-AB59A348340F}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShortcutKeys" BuildFlags="">
+          <Topic Id="{CB0624ED-FF3B-44D2-9201-AB59A348340F}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShortcutKeys" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">HotKeys Reference</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:11Z">&lt;TABLE cellSpacing=2 cellPadding=2&gt;
@@ -708,22 +718,22 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{192FCBEA-75FA-4ECF-B78B-724DF39B0C41}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{AD73B7BE-39AA-4150-89B5-0B516495D172}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{192FCBEA-75FA-4ECF-B78B-724DF39B0C41}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{AD73B7BE-39AA-4150-89B5-0B516495D172}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{65CF996F-5CF4-40C0-BDD8-3774DF9B4A30}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{65CF996F-5CF4-40C0-BDD8-3774DF9B4A30}">
                 <Keyword m="2007-10-10T21:04:29Z">Reference</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{F6AA6682-A002-4D6E-91A9-3D4729D49790}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{F6AA6682-A002-4D6E-91A9-3D4729D49790}">
                 <Keyword m="2007-10-10T21:04:29Z">Hot Keys</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{76C00168-2C1B-4356-9B64-1AFE2BE81F43}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{76C00168-2C1B-4356-9B64-1AFE2BE81F43}">
                 <Keyword m="2007-10-10T21:04:29Z">Shortcut Keys</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{451781D6-943A-4303-BD63-8BD011D8AEEF}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{451781D6-943A-4303-BD63-8BD011D8AEEF}">
                 <Keyword m="2007-10-10T21:04:29Z">Keyboard</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -741,10 +751,11 @@
         <Caption m="2007-10-10T21:04:29Z">Customers</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="8" Name="CustomerAdd" BuildFlags="">
+          <Topic Id="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="8" Name="CustomerAdd" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Adding a customer</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:11Z">&lt;OL&gt;
@@ -752,30 +763,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{FBC32B6A-326C-4901-8C33-7C8334D89C3E}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{FBC32B6A-326C-4901-8C33-7C8334D89C3E}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{C33B9EC2-8EAF-42C1-84C9-C806A16B54CF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{C33B9EC2-8EAF-42C1-84C9-C806A16B54CF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{BEC0ED03-D5E6-463F-9FAE-52C6BF1DFBDC}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{BEC0ED03-D5E6-463F-9FAE-52C6BF1DFBDC}">
                 <Keyword m="2007-10-10T21:04:29Z">Customer|Adding</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{1D623837-7F4C-46C5-ABBD-F78EC47F9E9C}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{1D623837-7F4C-46C5-ABBD-F78EC47F9E9C}">
                 <Keyword m="2007-10-10T21:04:29Z">Adding a customer</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{D3853457-BE6B-4A79-B11B-A478CC90E618}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="16" Name="CustomerEdit" BuildFlags="">
+          <Topic Id="{D3853457-BE6B-4A79-B11B-A478CC90E618}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="16" Name="CustomerEdit" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Editing a customer</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:11Z">&lt;OL&gt;
@@ -784,30 +796,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{6D694B3B-E79E-4578-8DA3-7E275A96C735}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{6D694B3B-E79E-4578-8DA3-7E275A96C735}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{0E023A8D-BA75-442D-ADB2-3572C3EF7765}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{0E023A8D-BA75-442D-ADB2-3572C3EF7765}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{EB4C5A8E-499F-44D9-BBF8-9D65971F728E}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{EB4C5A8E-499F-44D9-BBF8-9D65971F728E}">
                 <Keyword m="2007-10-10T21:04:29Z">Customer|Editing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{B13574B2-E977-4222-99FA-8AFF93D8F5C7}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B13574B2-E977-4222-99FA-8AFF93D8F5C7}">
                 <Keyword m="2007-10-10T21:04:29Z">Editing a customer</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{02A1E018-C3DD-466B-83D1-E5863B6DF623}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CustomerDelete" BuildFlags="">
+          <Topic Id="{02A1E018-C3DD-466B-83D1-E5863B6DF623}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CustomerDelete" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Deleting a customer</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -819,20 +832,20 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{E2BB9AA1-AFE7-492B-95A4-578D6A8C3E1F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{E2BB9AA1-AFE7-492B-95A4-578D6A8C3E1F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{4D4D0309-5106-48F7-AD52-2297A2B67BE6}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{4D4D0309-5106-48F7-AD52-2297A2B67BE6}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{24D38357-40B5-433E-BBCC-E72E2406D28B}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{24D38357-40B5-433E-BBCC-E72E2406D28B}">
                 <Keyword m="2007-10-10T21:04:29Z">Customer|Deleting</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{1B986C27-E4FD-4327-A358-011C60DC4791}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{1B986C27-E4FD-4327-A358-011C60DC4791}">
                 <Keyword m="2007-10-10T21:04:29Z">Deleting a customer</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -845,10 +858,11 @@
         <Caption m="2007-10-10T21:04:29Z">Employees</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="9" Name="EmployeeAdd" BuildFlags="">
+          <Topic Id="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="9" Name="EmployeeAdd" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Adding an employee</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -856,30 +870,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{AAC24F9E-2CE6-4825-83F1-EABAE51C62D8}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{AAC24F9E-2CE6-4825-83F1-EABAE51C62D8}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{77E11799-BF97-4150-8F33-544975A9709F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{77E11799-BF97-4150-8F33-544975A9709F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{58349B04-80F1-403F-870F-FD9BF2A239E9}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{58349B04-80F1-403F-870F-FD9BF2A239E9}">
                 <Keyword m="2007-10-10T21:04:29Z">Employee|Adding</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{3D04DF85-82D8-436B-929D-DB5B6399618A}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{3D04DF85-82D8-436B-929D-DB5B6399618A}">
                 <Keyword m="2007-10-10T21:04:29Z">Adding an employee</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{74AF0629-88CB-4B9E-9237-DBC12C243374}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="17" Name="EmployeeEdit" BuildFlags="">
+          <Topic Id="{74AF0629-88CB-4B9E-9237-DBC12C243374}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="17" Name="EmployeeEdit" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Editing an employee</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -888,30 +903,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{6B538099-72B4-4362-8C0B-A76B303F7F9A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{6B538099-72B4-4362-8C0B-A76B303F7F9A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{A30ABF39-BD74-408B-BEC9-2401A863FD0E}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{A30ABF39-BD74-408B-BEC9-2401A863FD0E}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{486C8E73-6617-46AD-92BC-1F9575507F85}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{486C8E73-6617-46AD-92BC-1F9575507F85}">
                 <Keyword m="2007-10-10T21:04:29Z">Employee|Editing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{A5ACE41F-A813-484B-9ADF-311CAB9980D6}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{A5ACE41F-A813-484B-9ADF-311CAB9980D6}">
                 <Keyword m="2007-10-10T21:04:29Z">Editing an employee</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{B71A1177-1546-408B-A8E6-0E85E1D9515E}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="EmployeeDelete" BuildFlags="">
+          <Topic Id="{B71A1177-1546-408B-A8E6-0E85E1D9515E}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="EmployeeDelete" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Deleting an employee</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -923,20 +939,20 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{1AE8ACCD-CE94-4716-A027-2145A40E5AAD}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{1AE8ACCD-CE94-4716-A027-2145A40E5AAD}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{B86C0305-B794-404B-8A2C-183014202A3D}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{B86C0305-B794-404B-8A2C-183014202A3D}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{EAEB8B23-2B59-4A4D-8EC7-E94868DC0FFA}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{EAEB8B23-2B59-4A4D-8EC7-E94868DC0FFA}">
                 <Keyword m="2007-10-10T21:04:29Z">Employee|Deleting</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{19EAD2B1-4A1A-4E5E-A2A0-28480D44008D}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{19EAD2B1-4A1A-4E5E-A2A0-28480D44008D}">
                 <Keyword m="2007-10-10T21:04:29Z">Deleting an employee</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -949,10 +965,11 @@
         <Caption m="2007-10-10T21:04:29Z">Products</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{34618C14-DEBB-488E-81FC-497B3D338FA2}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="11" Name="ProductAdd" BuildFlags="">
+          <Topic Id="{34618C14-DEBB-488E-81FC-497B3D338FA2}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="11" Name="ProductAdd" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Adding a product</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -960,30 +977,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{ED030BAB-4894-48B4-AAA1-927A555FE744}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{ED030BAB-4894-48B4-AAA1-927A555FE744}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{C23CA840-6811-41AC-884C-7BE0DA3E130B}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{C23CA840-6811-41AC-884C-7BE0DA3E130B}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{E9869B44-EB3E-4F4E-97CE-91C89916AA18}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{E9869B44-EB3E-4F4E-97CE-91C89916AA18}">
                 <Keyword m="2007-10-10T21:04:29Z">Product|Adding</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{FAB026A3-B890-435F-9927-AF27CB05586C}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{FAB026A3-B890-435F-9927-AF27CB05586C}">
                 <Keyword m="2007-10-10T21:04:29Z">Adding a product</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="18" Name="ProductEdit" BuildFlags="">
+          <Topic Id="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="18" Name="ProductEdit" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Editing a product</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -992,30 +1010,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{26BEAB20-142C-460A-886B-E9C698EE3E5C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{26BEAB20-142C-460A-886B-E9C698EE3E5C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{85ED76BC-D11E-495C-9196-B0A04AB60262}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{85ED76BC-D11E-495C-9196-B0A04AB60262}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{4DF89B3F-1D1E-4CA6-B282-96C178F1A61A}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{4DF89B3F-1D1E-4CA6-B282-96C178F1A61A}">
                 <Keyword m="2007-10-10T21:04:29Z">Product|Editing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{D278BD96-1665-4095-840F-8DBB45C9AA3E}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{D278BD96-1665-4095-840F-8DBB45C9AA3E}">
                 <Keyword m="2007-10-10T21:04:29Z">Editing a product</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ProductDelete" BuildFlags="">
+          <Topic Id="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ProductDelete" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Deleting a product</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1027,20 +1046,20 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{753B82AF-E84F-4B15-B3FA-DDA59CD15F5C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{753B82AF-E84F-4B15-B3FA-DDA59CD15F5C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{C8D2659E-8F5F-4DD8-A4A4-0BA2687A0046}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{C8D2659E-8F5F-4DD8-A4A4-0BA2687A0046}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{B75F6EC2-119A-46FA-AF81-0DECA35800BF}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B75F6EC2-119A-46FA-AF81-0DECA35800BF}">
                 <Keyword m="2007-10-10T21:04:29Z">Product|Delete</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{47588AC3-DF4B-48B9-A7DC-FF02B67BC7E2}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{47588AC3-DF4B-48B9-A7DC-FF02B67BC7E2}">
                 <Keyword m="2007-10-10T21:04:29Z">Deleting a product</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1053,10 +1072,11 @@
         <Caption m="2007-10-10T21:04:29Z">Suppliers</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:40Z" PageTypeName="" AutoIndex="true" HelpContextIds="12" Name="SupplierAdd" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:40Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="12" Name="SupplierAdd" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Adding a supplier</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1064,30 +1084,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{07D1DD8D-CCA5-4E0E-8005-994F8553B395}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{07D1DD8D-CCA5-4E0E-8005-994F8553B395}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{8D898C84-D31C-4EEB-B1EB-1836908A1E69}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{8D898C84-D31C-4EEB-B1EB-1836908A1E69}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{64941572-6F8B-4AB9-9782-E8824917CECD}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{64941572-6F8B-4AB9-9782-E8824917CECD}">
                 <Keyword m="2007-10-10T21:04:29Z">Supplier|Adding</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{D8186AE7-4BD7-4999-880C-28B1B3F81EC0}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{D8186AE7-4BD7-4999-880C-28B1B3F81EC0}">
                 <Keyword m="2007-10-10T21:04:29Z">Adding a supplier</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{8C259DB2-5201-4160-B175-BAB75696F0FD}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:40Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="SupplierEdit" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{8C259DB2-5201-4160-B175-BAB75696F0FD}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:40Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="SupplierEdit" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Editing a supplier</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1096,30 +1117,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{5796AECC-DDF5-4FC1-AC07-0A192ACED607}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{5796AECC-DDF5-4FC1-AC07-0A192ACED607}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{2EA07797-0034-4964-8AB2-C1DEA41C0D20}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{2EA07797-0034-4964-8AB2-C1DEA41C0D20}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{042D701B-D558-4996-B96B-0B55FF666B4D}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{042D701B-D558-4996-B96B-0B55FF666B4D}">
                 <Keyword m="2007-10-10T21:04:29Z">Supplier|Editing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{B3722197-E7B2-43F7-88CF-1F0DC612CA08}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B3722197-E7B2-43F7-88CF-1F0DC612CA08}">
                 <Keyword m="2007-10-10T21:04:29Z">Editing a supplier</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{462B3324-3071-4CC2-A505-2CB4A23B4607}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:41Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="SupplierDelete" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{462B3324-3071-4CC2-A505-2CB4A23B4607}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:41Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="SupplierDelete" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Deleting a supplier</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1131,20 +1153,20 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{B95B5CA6-0ED5-4D33-A680-57DB7E0A0DC4}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{B95B5CA6-0ED5-4D33-A680-57DB7E0A0DC4}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{56D20E7A-D9D0-4C4D-9042-2C2D2AC45AC5}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{56D20E7A-D9D0-4C4D-9042-2C2D2AC45AC5}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{73816371-C69A-460B-A485-067CBCC0851E}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{73816371-C69A-460B-A485-067CBCC0851E}">
                 <Keyword m="2007-10-10T21:04:29Z">Supplier|Deleting</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{18AD637B-E886-480B-AD22-97055F73188C}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{18AD637B-E886-480B-AD22-97055F73188C}">
                 <Keyword m="2007-10-10T21:04:29Z">Deleting a supplier</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1157,10 +1179,11 @@
         <Caption m="2007-10-10T21:04:29Z">Orders</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="10" Name="OrderAdd" BuildFlags="">
+          <Topic Id="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="10" Name="OrderAdd" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Adding an order</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1168,30 +1191,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{FF6505CB-B6E6-4768-8039-A0D7CD7CC9F8}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{FF6505CB-B6E6-4768-8039-A0D7CD7CC9F8}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{F8DA27C7-F30F-420A-B5DF-0644952E58B2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{F8DA27C7-F30F-420A-B5DF-0644952E58B2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{F2C688AB-38BA-48A0-8B9E-CF815F72151D}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{F2C688AB-38BA-48A0-8B9E-CF815F72151D}">
                 <Keyword m="2007-10-10T21:04:29Z">Order|Adding</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{30970428-7EEE-43DD-888D-D44F37D26C02}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{30970428-7EEE-43DD-888D-D44F37D26C02}">
                 <Keyword m="2007-10-10T21:04:29Z">Adding an order</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="13" Name="OrderEdit" BuildFlags="">
+          <Topic Id="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="13" Name="OrderEdit" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Editing an order</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1200,30 +1224,31 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{49A8F2F6-9776-4BF8-A02B-A8D495E7A049}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{49A8F2F6-9776-4BF8-A02B-A8D495E7A049}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{A4D3314F-AE9A-4E14-8E8D-205F67A8C8EC}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{A4D3314F-AE9A-4E14-8E8D-205F67A8C8EC}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{6DAF21EB-973D-42FD-9787-734F16516567}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{6DAF21EB-973D-42FD-9787-734F16516567}">
                 <Keyword m="2007-10-10T21:04:29Z">Order|Editing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{6A132087-247B-4F7E-A01D-5CB6501178E0}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{6A132087-247B-4F7E-A01D-5CB6501178E0}">
                 <Keyword m="2007-10-10T21:04:29Z">Editing an order</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="OrderDelete" BuildFlags="">
+          <Topic Id="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="OrderDelete" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Deleting an order</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1234,20 +1259,20 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{740888E0-3292-4FE8-B300-A0A9DA32F7AC}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{740888E0-3292-4FE8-B300-A0A9DA32F7AC}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{BCBD3379-F126-4BEF-99BE-4E5AB94EB418}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{BCBD3379-F126-4BEF-99BE-4E5AB94EB418}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{0CED5A76-9D72-4B93-9A1C-9FA4C2694FFD}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{0CED5A76-9D72-4B93-9A1C-9FA4C2694FFD}">
                 <Keyword m="2007-10-10T21:04:29Z">Order|Deleting</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{BE8F3B06-7D36-42D3-8C93-EEAE28A1D884}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{BE8F3B06-7D36-42D3-8C93-EEAE28A1D884}">
                 <Keyword m="2007-10-10T21:04:29Z">Deleting an order</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1260,10 +1285,11 @@
         <Caption m="2007-10-10T21:04:29Z">Views</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{632AE989-92D6-4262-8E4E-04719B74E56F}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="3" Name="CustomersView" BuildFlags="">
+          <Topic Id="{632AE989-92D6-4262-8E4E-04719B74E56F}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="3" Name="CustomersView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The customers view</Title>
             <ContentsTitle m="2007-10-10T21:04:29Z">Customers</ContentsTitle>
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;TABLE cellSpacing=2 cols=2 cellPadding=2&gt;
@@ -1276,37 +1302,38 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{CEABB4B7-B17D-429C-B0F8-5F24792DF031}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{CEABB4B7-B17D-429C-B0F8-5F24792DF031}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{887A5E7A-AF8C-46C3-A6E0-03BD69C58192}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:10Z" />
               </TopicLink>
-              <TopicLink Id="{CF214131-37B1-471E-AC02-985A17743191}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{CF214131-37B1-471E-AC02-985A17743191}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{D3853457-BE6B-4A79-B11B-A478CC90E618}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:10Z" />
               </TopicLink>
-              <TopicLink Id="{D3F09D6F-D466-40A4-A378-0AEB542AB384}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{D3F09D6F-D466-40A4-A378-0AEB542AB384}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{02A1E018-C3DD-466B-83D1-E5863B6DF623}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:10Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{2B69C645-863D-4BCF-8201-2D7CA45AC1C5}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{2B69C645-863D-4BCF-8201-2D7CA45AC1C5}">
                 <Keyword m="2007-10-10T21:04:29Z">View|Customers</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{721353C0-549D-470F-8269-FB974342A656}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{721353C0-549D-470F-8269-FB974342A656}">
                 <Keyword m="2007-10-10T21:04:29Z">Customer|Viewing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{0F31B99C-FF9E-41C9-ABBB-822AD8B6BF69}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{0F31B99C-FF9E-41C9-ABBB-822AD8B6BF69}">
                 <Keyword m="2007-10-10T21:04:29Z">Customers View</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{A23C21A0-B6B5-45BC-A7E1-DC16E7E297F8}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="4" Name="EmployeesView" BuildFlags="">
+          <Topic Id="{A23C21A0-B6B5-45BC-A7E1-DC16E7E297F8}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="4" Name="EmployeesView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The employees view</Title>
             <ContentsTitle m="2007-10-10T21:04:29Z">Employees</ContentsTitle>
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;TABLE cellSpacing=2 cols=2 cellPadding=2&gt;
@@ -1319,37 +1346,38 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{6570C8BB-E522-46AF-B73B-1960392A0858}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{6570C8BB-E522-46AF-B73B-1960392A0858}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{A457AB2C-5EF5-46BF-B10A-3476ABAC6F42}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:10Z" />
               </TopicLink>
-              <TopicLink Id="{392D23A8-D35C-441A-A06E-790A4B7B5835}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{392D23A8-D35C-441A-A06E-790A4B7B5835}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{74AF0629-88CB-4B9E-9237-DBC12C243374}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{799E850F-58BF-41C8-B2C6-0B0263EB399E}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{799E850F-58BF-41C8-B2C6-0B0263EB399E}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{B71A1177-1546-408B-A8E6-0E85E1D9515E}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{AF4087E8-CE43-479C-99A9-AF11FE6FA3BB}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{AF4087E8-CE43-479C-99A9-AF11FE6FA3BB}">
                 <Keyword m="2007-10-10T21:04:29Z">View|Employees</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{3BA1FFF2-3685-4CD0-826E-800FA2307618}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{3BA1FFF2-3685-4CD0-826E-800FA2307618}">
                 <Keyword m="2007-10-10T21:04:29Z">Employee|Viewing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{3F7E8BF2-0C01-42A1-8C04-BEF3DD8BAE21}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{3F7E8BF2-0C01-42A1-8C04-BEF3DD8BAE21}">
                 <Keyword m="2007-10-10T21:04:29Z">Employees View</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{774892BC-9709-4A4B-A395-D166C7C67C48}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="6" Name="ProductsView" BuildFlags="">
+          <Topic Id="{774892BC-9709-4A4B-A395-D166C7C67C48}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="6" Name="ProductsView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The products view</Title>
             <ContentsTitle m="2007-10-10T21:04:29Z">Products</ContentsTitle>
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;TABLE cellSpacing=2 cols=2 cellPadding=2&gt;
@@ -1362,37 +1390,38 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{2DF6F371-F1C4-4727-9895-19891965BB5C}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{2DF6F371-F1C4-4727-9895-19891965BB5C}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{34618C14-DEBB-488E-81FC-497B3D338FA2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{CB4B0140-0F1B-4468-8C33-1B9EDD8BB1FB}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{CB4B0140-0F1B-4468-8C33-1B9EDD8BB1FB}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{93FE991F-BAFE-4D52-94BB-58CD3967E51B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{9A677F79-49C4-4582-8292-22E18F5CDE88}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{9A677F79-49C4-4582-8292-22E18F5CDE88}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{CFB8DF78-021A-48AC-9AD5-4325A4A0FCAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{E789EDE1-0511-44CB-BC8B-BCBA44007A8F}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{E789EDE1-0511-44CB-BC8B-BCBA44007A8F}">
                 <Keyword m="2007-10-10T21:04:29Z">View|Products</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{472A5340-5DA4-44CF-8C5E-84772E64EB0F}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{472A5340-5DA4-44CF-8C5E-84772E64EB0F}">
                 <Keyword m="2007-10-10T21:04:29Z">Product|View</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{8029213F-2067-4C65-B03C-5A0C97F4AD40}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{8029213F-2067-4C65-B03C-5A0C97F4AD40}">
                 <Keyword m="2007-10-10T21:04:29Z">Products View</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{E574023B-3100-4C41-B2C9-5ECA6C1A2FA0}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="7" Name="SuppliersView" BuildFlags="">
+          <Topic Id="{E574023B-3100-4C41-B2C9-5ECA6C1A2FA0}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="7" Name="SuppliersView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The suppliers view</Title>
             <ContentsTitle m="2007-10-10T21:04:29Z">Suppliers</ContentsTitle>
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;TABLE cellSpacing=2 cols=2 cellPadding=2&gt;
@@ -1405,37 +1434,38 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{42E58BFC-84B9-4E7C-8DE1-051468DEFAE3}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{42E58BFC-84B9-4E7C-8DE1-051468DEFAE3}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{218F9C5A-E0B6-45E1-991C-FD4678F2D3D2}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{AF48CF78-46DB-4961-9E50-571D002DF63A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{AF48CF78-46DB-4961-9E50-571D002DF63A}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{8C259DB2-5201-4160-B175-BAB75696F0FD}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{EF5921B4-E3F6-407D-8FB4-CD1618B1AE48}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{EF5921B4-E3F6-407D-8FB4-CD1618B1AE48}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{462B3324-3071-4CC2-A505-2CB4A23B4607}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{5857011D-1CB0-4ABD-9FB9-E0C50E835EEE}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{5857011D-1CB0-4ABD-9FB9-E0C50E835EEE}">
                 <Keyword m="2007-10-10T21:04:29Z">View|Suppliers</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{5A52D307-1CE6-4579-B53C-D39176C509FB}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{5A52D307-1CE6-4579-B53C-D39176C509FB}">
                 <Keyword m="2007-10-10T21:04:29Z">Supplier|Viewing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{E6D062F4-03BF-4A8E-84A6-352110E23E30}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{E6D062F4-03BF-4A8E-84A6-352110E23E30}">
                 <Keyword m="2007-10-10T21:04:29Z">Suppliers View</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{7874FD30-1AF0-4AD7-B339-3AD2AFC824E9}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="5" Name="OrdersView" BuildFlags="">
+          <Topic Id="{7874FD30-1AF0-4AD7-B339-3AD2AFC824E9}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="5" Name="OrdersView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">The orders view</Title>
             <ContentsTitle m="2007-10-10T21:04:29Z">Orders</ContentsTitle>
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;TABLE cellSpacing=2 cols=2 cellPadding=2&gt;
@@ -1448,60 +1478,61 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{78A7E943-C064-489A-AC61-FCF64CD12116}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{78A7E943-C064-489A-AC61-FCF64CD12116}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{3318316B-5BF5-4CC6-9EF6-5D476DF7A2FF}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{3C5D90AA-7C53-4F5A-8270-7D858BD6DCCF}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{3C5D90AA-7C53-4F5A-8270-7D858BD6DCCF}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{6163DD76-555E-4AA4-A04F-0FC5FA9CC05B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
-              <TopicLink Id="{2424D184-A899-4FA9-938F-AB6AE7EF9A34}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{2424D184-A899-4FA9-938F-AB6AE7EF9A34}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{42F8464A-4BB4-4B75-826B-9DFF2770CBAA}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:11Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{EA64D649-400B-4551-8565-461CEC438ABB}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{EA64D649-400B-4551-8565-461CEC438ABB}">
                 <Keyword m="2007-10-10T21:04:29Z">View|Orders</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{E68B34F0-4978-4D60-B07E-25C3D93741C5}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{E68B34F0-4978-4D60-B07E-25C3D93741C5}">
                 <Keyword m="2007-10-10T21:04:29Z">Order|Viewing</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{DE406F28-286C-469D-B567-0BF713D3C0F0}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{DE406F28-286C-469D-B567-0BF713D3C0F0}">
                 <Keyword m="2007-10-10T21:04:29Z">Orders view</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{DEB63660-4D59-4979-9A84-5600774470EC}" Status="In Progress" CreatedOn="2004-09-07T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserView" BuildFlags="">
+          <Topic Id="{DEB63660-4D59-4979-9A84-5600774470EC}" Status="In Progress" CreatedOn="2004-09-07T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserView" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Browser</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">The browser window allows you to view local or remote web pages</Content>
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{FDA07859-7BAB-4A28-9181-A83A8AAB1E63}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{FDA07859-7BAB-4A28-9181-A83A8AAB1E63}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:14Z" />
               </TopicLink>
-              <TopicLink Id="{F5BC512B-DEB0-4389-8C73-2E54F6BB22E4}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{F5BC512B-DEB0-4389-8C73-2E54F6BB22E4}" CategoryId="" TopicLinkCategorySource="TargetItemCategory" Target="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:06:14Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{12525E8B-A2F3-4B91-8234-DAC0509D6DEB}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{12525E8B-A2F3-4B91-8234-DAC0509D6DEB}">
                 <Keyword m="2007-10-10T21:04:29Z">Browser</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{8506609D-F04F-423D-BFF1-CE383BB734F1}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{8506609D-F04F-423D-BFF1-CE383BB734F1}">
                 <Keyword m="2007-10-10T21:04:29Z">Web</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{96CB2078-B5BA-4218-B6CD-8B0783B734A5}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{96CB2078-B5BA-4218-B6CD-8B0783B734A5}">
                 <Keyword m="2007-10-10T21:04:29Z">Page</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1514,10 +1545,11 @@
         <Caption m="2007-10-10T21:04:29Z">Categories</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CategoryAdd" BuildFlags="">
+          <Topic Id="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CategoryAdd" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Adding a new category</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;OL&gt;
@@ -1527,27 +1559,28 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{77847D3E-6665-4D72-B4F5-40D4463814F0}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{5EC19138-EBE1-4B85-BC96-2B202911213C}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{77847D3E-6665-4D72-B4F5-40D4463814F0}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{5EC19138-EBE1-4B85-BC96-2B202911213C}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{C6DEA8A4-9EB1-4A09-9ABC-5E31A031039F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{C6DEA8A4-9EB1-4A09-9ABC-5E31A031039F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{22FBDD67-E2DA-4A24-A2C7-BDA91C4261FF}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{22FBDD67-E2DA-4A24-A2C7-BDA91C4261FF}">
                 <Keyword m="2007-10-10T21:04:29Z">Category|Adding</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{5EC19138-EBE1-4B85-BC96-2B202911213C}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="15" Name="CategoryEdit" BuildFlags="">
+          <Topic Id="{5EC19138-EBE1-4B85-BC96-2B202911213C}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2005-07-06T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="15" Name="CategoryEdit" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Editing a category</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:12Z">&lt;OL&gt;
@@ -1560,27 +1593,28 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{4AA0B552-B4BF-4EE4-9F11-6EA1C37AA422}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{4AA0B552-B4BF-4EE4-9F11-6EA1C37AA422}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{7FE6DBE5-F56F-4425-BD0B-C04340A7468A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{7FE6DBE5-F56F-4425-BD0B-C04340A7468A}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{993D608C-0841-4D07-9D10-3F427A0BCFB2}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{993D608C-0841-4D07-9D10-3F427A0BCFB2}">
                 <Keyword m="2007-10-10T21:04:29Z">Category|Editing</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CategoryDelete" BuildFlags="">
+          <Topic Id="{8AFBF264-CE62-4C00-BE7E-58CB063E9487}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2004-09-07T00:00:00Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="CategoryDelete" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Deleting a category</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:13Z">&lt;OL&gt;
@@ -1593,17 +1627,17 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{64455789-5A2B-45E7-8BF9-392C079DDBAF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{64455789-5A2B-45E7-8BF9-392C079DDBAF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{E0B9234C-5F1E-4C66-BD40-21B3F7C983A4}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{EE6A3311-505B-4E10-B69E-B2BBB4C64F9F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{5EC19138-EBE1-4B85-BC96-2B202911213C}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{EE6A3311-505B-4E10-B69E-B2BBB4C64F9F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{5EC19138-EBE1-4B85-BC96-2B202911213C}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{51D781D9-7F56-4A5D-9FE5-45D197C22AC7}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{51D781D9-7F56-4A5D-9FE5-45D197C22AC7}">
                 <Keyword m="2007-10-10T21:04:29Z">Category|Deleting</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1616,10 +1650,11 @@
         <Caption m="2007-10-10T21:04:29Z">Shipping</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{FCB14376-37CD-4DA8-949F-C8578AF8313D}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:36Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShipperAdd" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{FCB14376-37CD-4DA8-949F-C8578AF8313D}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:36Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShipperAdd" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Adding a new shipper</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:04:29Z">&lt;OL&gt;
@@ -1629,27 +1664,28 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{5C1F7C4F-EA5B-4748-9683-884B827360A2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{058E53DD-A1D1-4788-A773-B63F395AE195}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{5C1F7C4F-EA5B-4748-9683-884B827360A2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{058E53DD-A1D1-4788-A773-B63F395AE195}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{E3900DF3-D52C-4080-A10A-64E489C97BBF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{90B6C1AC-5687-4F4D-B212-33E197310519}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{E3900DF3-D52C-4080-A10A-64E489C97BBF}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{90B6C1AC-5687-4F4D-B212-33E197310519}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{2AA963D4-1A03-4236-9032-689E2F3DCD4E}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{2AA963D4-1A03-4236-9032-689E2F3DCD4E}">
                 <Keyword m="2007-10-10T21:04:29Z">Shipper|Adding</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{058E53DD-A1D1-4788-A773-B63F395AE195}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:37Z" PageTypeName="" AutoIndex="true" HelpContextIds="14" Name="ShipperEdit" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{058E53DD-A1D1-4788-A773-B63F395AE195}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:37Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="14" Name="ShipperEdit" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Editing a shipper</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:13Z">&lt;OL&gt;
@@ -1662,27 +1698,28 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{819739C3-BF4F-4B76-B14D-F75FEDCF88F7}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{FCB14376-37CD-4DA8-949F-C8578AF8313D}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{819739C3-BF4F-4B76-B14D-F75FEDCF88F7}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{FCB14376-37CD-4DA8-949F-C8578AF8313D}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{139F8F02-D5C6-4C47-9418-6F39D317015F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{90B6C1AC-5687-4F4D-B212-33E197310519}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{139F8F02-D5C6-4C47-9418-6F39D317015F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{90B6C1AC-5687-4F4D-B212-33E197310519}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{BEB3F2D1-9275-4426-9542-8B7B6FFFA5BE}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{BEB3F2D1-9275-4426-9542-8B7B6FFFA5BE}">
                 <Keyword m="2007-10-10T21:04:29Z">Shipper|Editing</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{90B6C1AC-5687-4F4D-B212-33E197310519}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:37Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShipperDelete" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
+          <Topic Id="{90B6C1AC-5687-4F4D-B212-33E197310519}" Status="In Progress" CreatedOn="2004-08-23T00:00:00Z" ModifiedOn="2007-10-11T16:37:37Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ShipperDelete" BuildFlags="{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}">
             <Title m="2007-10-10T21:04:29Z">Deleting a shipper</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:06:13Z">&lt;OL&gt;
@@ -1695,17 +1732,17 @@
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{2B360C37-2F05-4BEB-A3B6-2BC072A494D5}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{FCB14376-37CD-4DA8-949F-C8578AF8313D}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{2B360C37-2F05-4BEB-A3B6-2BC072A494D5}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{FCB14376-37CD-4DA8-949F-C8578AF8313D}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
-              <TopicLink Id="{75FA08E4-7109-4A02-A9A6-596E067AB6C2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{058E53DD-A1D1-4788-A773-B63F395AE195}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{75FA08E4-7109-4A02-A9A6-596E067AB6C2}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{058E53DD-A1D1-4788-A773-B63F395AE195}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{07243093-BB5F-4E45-B19F-4816FA87976A}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{07243093-BB5F-4E45-B19F-4816FA87976A}">
                 <Keyword m="2007-10-10T21:04:29Z">Shipper|Deleting</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1718,58 +1755,60 @@
         <Caption m="2007-10-10T21:04:29Z">Scribble</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{29BB5AEC-BBEF-4FC0-8954-69D155501460}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:18Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ScribbleLineColor" BuildFlags="">
+          <Topic Id="{29BB5AEC-BBEF-4FC0-8954-69D155501460}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:18Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ScribbleLineColor" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Changing the line color</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:14:18Z">&lt;P&gt;Open the drop down color list and select a new color&lt;/P&gt;</Content>
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{6D8742BB-8461-4FD4-BDBC-DCEB39694BEA}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{6D8742BB-8461-4FD4-BDBC-DCEB39694BEA}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{48C6CE08-F845-4B90-A8B8-3C743548CAD9}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{48C6CE08-F845-4B90-A8B8-3C743548CAD9}">
                 <Keyword m="2007-10-10T21:04:29Z">Scribble|Line Color</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{D07A7153-D440-4699-924C-B7DD169EFBE7}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{D07A7153-D440-4699-924C-B7DD169EFBE7}">
                 <Keyword m="2007-10-10T21:04:29Z">Color</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{D9B635AF-24A4-4CF0-A674-C300E44A6005}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{D9B635AF-24A4-4CF0-A674-C300E44A6005}">
                 <Keyword m="2007-10-10T21:04:29Z">Line</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:23Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ScribbleLineWidth" BuildFlags="">
+          <Topic Id="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:23Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="ScribbleLineWidth" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Changing the line width</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:14:23Z">&lt;P&gt;Adjust the slider from left to right. The further to the ride the slider is, the thicker the line will be&lt;/P&gt;</Content>
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{D1578002-7CD2-4E7B-A4F1-55AEEA4AABDE}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{D1578002-7CD2-4E7B-A4F1-55AEEA4AABDE}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{F1991C20-7CFE-419E-8738-B2C2B5C0A69B}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{3931D976-8089-4810-8C67-7415EF8B6C18}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{3931D976-8089-4810-8C67-7415EF8B6C18}">
                 <Keyword m="2007-10-10T21:04:29Z">Scribble|Width</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{B9D4F1EA-17E9-4E6C-9A3A-22BDB65EE54D}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B9D4F1EA-17E9-4E6C-9A3A-22BDB65EE54D}">
                 <Keyword m="2007-10-10T21:04:29Z">Width</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{B71160E3-B752-407F-98F8-8FE14EB4AEFD}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{B71160E3-B752-407F-98F8-8FE14EB4AEFD}">
                 <Keyword m="2007-10-10T21:04:29Z">Line</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1782,52 +1821,54 @@
         <Caption m="2007-10-10T21:04:29Z">Browser</Caption>
         <ChildTopicCategories />
         <Topics>
-          <Topic Id="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:31Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserBack" BuildFlags="">
+          <Topic Id="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:31Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserBack" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Moving back in the history list</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:14:31Z">&lt;P&gt;In the Browser toolbar, click &lt;STRONG&gt;Back&lt;/STRONG&gt; &lt;IMG alt="" src="Images/Commands/RealWorld/BrowserBack.bmp" border=0&gt; &lt;/P&gt;</Content>
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{DBF363BF-58CE-4303-BE99-E6C089C94C6F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{DBF363BF-58CE-4303-BE99-E6C089C94C6F}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{2D964EF9-BC1D-4960-8EFF-AE440EB2CE8F}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{2D964EF9-BC1D-4960-8EFF-AE440EB2CE8F}">
                 <Keyword m="2007-10-10T21:04:29Z">Browser|Moving backwards</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{DF3D0BED-1285-4EB1-AB36-114B61EB9AB7}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{DF3D0BED-1285-4EB1-AB36-114B61EB9AB7}">
                 <Keyword m="2007-10-10T21:04:29Z">Backwards</Keyword>
               </TopicKeyword>
             </TopicKeywords>
             <PropertyDefinitionValues />
             <ExcludedOtherFiles />
           </Topic>
-          <Topic Id="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:36Z" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserForward" BuildFlags="">
+          <Topic Id="{B68D543F-3C4D-4A9A-A19F-56BFAA43EBA4}" Status="In Progress" CreatedOn="2004-08-24T00:00:00Z" ModifiedOn="2007-10-10T21:14:36Z" ModifiedBy="" PageTypeName="" AutoIndex="true" HelpContextIds="" Name="BrowserForward" BuildFlags="">
             <Title m="2007-10-10T21:04:29Z">Moving forward in the history list</Title>
             <ContentsTitle m="2006-07-31T14:06:12Z" />
             <Notes></Notes>
+            <CanonicalLink></CanonicalLink>
             <TopicSections>
               <TopicSection Name="BodyText">
                 <Content m="2007-10-10T21:14:36Z">&lt;P&gt;In the Browser toolbar, click &lt;STRONG&gt;Forward &lt;IMG alt="" src="Images/Commands/RealWorld/BrowserForward.bmp" border=0&gt;&lt;/STRONG&gt; &lt;/P&gt;</Content>
               </TopicSection>
             </TopicSections>
             <TopicLinks>
-              <TopicLink Id="{5E741E54-3450-45E2-80A0-54E70A9F001C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}" BuildFlags="">
+              <TopicLink BuildFlags="" Id="{5E741E54-3450-45E2-80A0-54E70A9F001C}" CategoryId="" TopicLinkCategorySource="SpecificValue" Target="{0CFAA6FC-C014-4746-B207-0E68A4F11F5F}">
                 <Title m="2007-10-10T21:04:29Z" />
                 <Category m="2007-10-10T21:04:29Z" />
               </TopicLink>
             </TopicLinks>
             <TopicKeywords>
-              <TopicKeyword Id="{CD1F35CC-5EBA-434C-A92B-A5FCE186CA72}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{CD1F35CC-5EBA-434C-A92B-A5FCE186CA72}">
                 <Keyword m="2007-10-10T21:04:29Z">Browser|Moving Forwards</Keyword>
               </TopicKeyword>
-              <TopicKeyword Id="{219624AC-CE75-4340-A8C1-A0E118258786}" BuildFlags="">
+              <TopicKeyword BuildFlags="" Id="{219624AC-CE75-4340-A8C1-A0E118258786}">
                 <Keyword m="2007-10-10T21:04:29Z">Forwards</Keyword>
               </TopicKeyword>
             </TopicKeywords>
@@ -1851,8 +1892,8 @@
     <IncludeTopicNameInTitle>false</IncludeTopicNameInTitle>
     <TopicEditorState>
       <Attributes>
-        <Attribute key="community_showPrivate" valuetype="boolean">True</Attribute>
-        <Attribute key="community_showPublic" valuetype="boolean">True</Attribute>
+        <Assembly key="community_showPrivate" valuetype="boolean">True</Assembly>
+        <Assembly key="community_showPublic" valuetype="boolean">True</Assembly>
       </Attributes>
     </TopicEditorState>
   </TopicsProjectPlugin>
@@ -1867,9 +1908,22 @@
     <DefaultQuipAccessToken></DefaultQuipAccessToken>
   </ContentSources>
   <ShortFileNames IsSaveMappingsEnabled="false" MappingProvider="DEFAULT" IsLengthLimitationEnabled="false" LengthLimit="0" />
+  <VersionsAndEditions>
+    <ContentDiscoveryUrl></ContentDiscoveryUrl>
+    <NavigationUrl></NavigationUrl>
+    <Versions Id="version">
+      <Caption m="2026-12-18T10:00:57.1745063Z">Version</Caption>
+      <VersionDefinitions />
+    </Versions>
+    <Editions Id="edition">
+      <Caption m="2026-12-18T10:00:57.173508Z">Edition</Caption>
+      <VersionDefinitions />
+    </Editions>
+  </VersionsAndEditions>
   <Publishing />
   <ProjectProfiles>
     <ProjectProfile Id="{9529CF64-7A5D-47A7-862C-4C45B8757508}" Name="Full">
+      <GenerateSiteMap>false</GenerateSiteMap>
       <DefaultItemQualifiedName></DefaultItemQualifiedName>
       <StripMetadata>false</StripMetadata>
       <AlwaysCopyTemplateFiles>true</AlwaysCopyTemplateFiles>
@@ -1937,25 +1991,25 @@
         <XmlIsland></XmlIsland>
         <IdentifyAccessInTitles>false</IdentifyAccessInTitles>
         <XmlCommentUsage>Merge</XmlCommentUsage>
-        <DiagramSettings OverviewNestingLevels="0" PageNestingLevels="0" DiagramStyleSource="Template">
-          <SuppressSingleObjectDiagrams>false</SuppressSingleObjectDiagrams>
+        <DiagramSettings OverviewNestingLevels="2" PageNestingLevels="2" DiagramStyleSource="Template">
+          <SuppressSingleObjectDiagrams>true</SuppressSingleObjectDiagrams>
           <DiagramStyle>
-            <CommonStyle OuterMargin="10" ShareSize="true">
+            <CommonStyle OuterMargin="2" ShareSize="false">
               <IsNewBrush>#FFFF0000</IsNewBrush>
-              <IsNewSize>10</IsNewSize>
+              <IsNewSize>6</IsNewSize>
               <UseDropShadow>false</UseDropShadow>
               <DropShadowOpacity>0.3</DropShadowOpacity>
               <DropShadowDepth>3</DropShadowDepth>
               <DropShadowColor>#FF000000</DropShadowColor>
               <DropShadowDirection>300</DropShadowDirection>
-              <Connector Brush="#FF808080" Thickness="1.5" StyleName="Solid" Indent="30" />
+              <Connector Brush="#FFB2B2B2" Thickness="1.5" StyleName="Solid" Indent="16" />
             </CommonStyle>
-            <ObjectItemStyle Font="Tahoma" FontSize="12" FontBrush="#FF000000" FontWeight="Normal" FontStyle="Normal" TextPadding="5" HorizontalAlignment="Left" BackgroundBrush="#FFADD8E6" BorderBrush="#FF808080" BorderThickness="0" EndCap="Rounded" />
-            <CollectionItemStyle Font="Tahoma" FontSize="12" FontBrush="#FF000000" FontWeight="Normal" FontStyle="Normal" TextPadding="5" HorizontalAlignment="Left" BackgroundBrush="#FFADD8E6" BorderBrush="#FF808080" BorderThickness="0" EndCap="Rounded" />
+            <ObjectItemStyle Font="Segoe UI" FontSize="12" FontBrush="#FF000000" FontWeight="Normal" FontStyle="Normal" TextPadding="4" HorizontalAlignment="Left" BackgroundBrush="#FF99CCFF" BorderBrush="#FFFFFFFF" BorderThickness="0" EndCap="Rounded" />
+            <CollectionItemStyle Font="Segoe UI" FontSize="12" FontBrush="#FF000000" FontWeight="Normal" FontStyle="Normal" TextPadding="4" HorizontalAlignment="Left" BackgroundBrush="#FFFFCC66" BorderBrush="#FF000000" BorderThickness="-0" EndCap="Point" />
           </DiagramStyle>
-          <DiagramRelationshipsFrom>All</DiagramRelationshipsFrom>
+          <DiagramRelationshipsFrom>PropertiesOnly</DiagramRelationshipsFrom>
           <IncludeFields>false</IncludeFields>
-          <DiagramDefaultCollectionMemberOnly>false</DiagramDefaultCollectionMemberOnly>
+          <DiagramDefaultCollectionMemberOnly>true</DiagramDefaultCollectionMemberOnly>
         </DiagramSettings>
         <IncludeVbNetDefaultConstructor>false</IncludeVbNetDefaultConstructor>
         <UseOverloadSummaryForMasterSummary>true</UseOverloadSummaryForMasterSummary>
@@ -2173,6 +2227,10 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
+        <TemplateName>2012 Style</TemplateName>
+        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
+        <SourceContentUsage>Merge</SourceContentUsage>
+        <UseSourceContent>true</UseSourceContent>
         <IncludeOverview>true</IncludeOverview>
         <IncludeOverviewReferencedChildren>false</IncludeOverviewReferencedChildren>
         <OverviewLevels>5</OverviewLevels>
@@ -2186,10 +2244,6 @@
         <DiagramItemMaxRecurse>3</DiagramItemMaxRecurse>
         <GenerateDiagrams>true</GenerateDiagrams>
         <IsOverrideTemplateDiagramStyleEnabled>false</IsOverrideTemplateDiagramStyleEnabled>
-        <TemplateName>2012 Style</TemplateName>
-        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
-        <SourceContentUsage>Merge</SourceContentUsage>
-        <UseSourceContent>true</UseSourceContent>
       </Xsd>
       <Filters />
       <WebService>
@@ -2203,6 +2257,7 @@
         <IsSampleDataColorized>true</IsSampleDataColorized>
         <ImplyJsonSchemas>true</ImplyJsonSchemas>
         <IsGroupedByResource>false</IsGroupedByResource>
+        <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
         <TemplateName>2012 Style</TemplateName>
@@ -2264,27 +2319,27 @@
         <HelpFileName></HelpFileName>
       </HelpCompiler>
       <RuleEngine>
-        <Rules Caption="" IsReadOnly="false" MatchType="All" Id="root">
+        <Rules MatchType="All" Caption="" IsReadOnly="false" Id="root">
           <Rules>
-            <RuleGroup Caption="" IsReadOnly="false" MatchType="All" Id="custom">
+            <RuleGroup MatchType="All" Caption="" IsReadOnly="false" Id="custom">
               <Rules>
-                <Rule Caption="Legacy Build Flag Filter" IsReadOnly="false" MatchType="Any" Id="dc9c0980-9cd9-4e8a-8e86-01d98da5410e">
+                <Rule MatchType="Any" Caption="Legacy Build Flag Filter" IsReadOnly="false" Id="dc9c0980-9cd9-4e8a-8e86-01d98da5410e">
                   <Conditions>
-                    <RuleCondition Caption="Legacy Build Flag Selections" IsReadOnly="false" BuildFlagMatchType="Any" Id="b73990b1-5866-424a-b491-8e8efd16fecd" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="Any" Caption="Legacy Build Flag Selections" IsReadOnly="false" Id="b73990b1-5866-424a-b491-8e8efd16fecd" Designer="BUILDFLAGS">
                       <BuildFlags>{4AAE0FD4-7313-4FEE-A25F-0785B885F736},{0D13A77A-EE67-4FC5-9F37-6C0649200D2F}</BuildFlags>
                     </RuleCondition>
-                    <RuleCondition Caption="Include content that has no Flags applied" IsReadOnly="false" BuildFlagMatchType="NoCustom" Id="8e331d89-5a1d-4fad-951b-51dcb5a94d9b" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="NoCustom" Caption="Include content that has no Flags applied" IsReadOnly="false" Id="8e331d89-5a1d-4fad-951b-51dcb5a94d9b" Designer="BUILDFLAGS">
                       <BuildFlags></BuildFlags>
                     </RuleCondition>
                   </Conditions>
                 </Rule>
               </Rules>
             </RuleGroup>
-            <RuleGroup Caption="" IsReadOnly="false" MatchType="All" Id="standard">
+            <RuleGroup MatchType="All" Caption="" IsReadOnly="false" Id="standard">
               <Rules>
-                <Rule Caption="" IsReadOnly="false" MatchType="All" Id="outputtype">
+                <Rule MatchType="All" Caption="" IsReadOnly="false" Id="outputtype">
                   <Conditions>
-                    <RuleCondition Caption="" IsReadOnly="false" BuildFlagMatchType="None" Id="f5f225c9-ba52-46ab-a798-6478fe43faa5" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="None" Caption="" IsReadOnly="false" Id="f5f225c9-ba52-46ab-a798-6478fe43faa5" Designer="BUILDFLAGS">
                       <BuildFlags>{46CEF21D-3301-4517-A875-A0906828390E}</BuildFlags>
                     </RuleCondition>
                   </Conditions>
@@ -2322,11 +2377,17 @@
         <GoogleAnalyticsId></GoogleAnalyticsId>
         <IsOtherHeadContentEnabled>false</IsOtherHeadContentEnabled>
         <OtherHeadContent></OtherHeadContent>
+        <CanonicalLinkBaseUrl></CanonicalLinkBaseUrl>
+        <GenerateCanonicalLinkAuto>false</GenerateCanonicalLinkAuto>
       </OtherFiles>
+      <VersionsAndEditions>
+        <EditionId></EditionId>
+      </VersionsAndEditions>
       <Publishing />
       <OutputDirectory></OutputDirectory>
     </ProjectProfile>
     <ProjectProfile Id="{3F2FAC2F-6454-422E-BEE8-1E1A6E50F7F4}" Name="Basic">
+      <GenerateSiteMap>false</GenerateSiteMap>
       <DefaultItemQualifiedName></DefaultItemQualifiedName>
       <StripMetadata>false</StripMetadata>
       <AlwaysCopyTemplateFiles>true</AlwaysCopyTemplateFiles>
@@ -2630,6 +2691,10 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
+        <TemplateName>2012 Style</TemplateName>
+        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
+        <SourceContentUsage>Merge</SourceContentUsage>
+        <UseSourceContent>true</UseSourceContent>
         <IncludeOverview>true</IncludeOverview>
         <IncludeOverviewReferencedChildren>false</IncludeOverviewReferencedChildren>
         <OverviewLevels>5</OverviewLevels>
@@ -2643,10 +2708,6 @@
         <DiagramItemMaxRecurse>3</DiagramItemMaxRecurse>
         <GenerateDiagrams>true</GenerateDiagrams>
         <IsOverrideTemplateDiagramStyleEnabled>false</IsOverrideTemplateDiagramStyleEnabled>
-        <TemplateName>2012 Style</TemplateName>
-        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
-        <SourceContentUsage>Merge</SourceContentUsage>
-        <UseSourceContent>true</UseSourceContent>
       </Xsd>
       <Filters />
       <WebService>
@@ -2660,6 +2721,7 @@
         <IsSampleDataColorized>true</IsSampleDataColorized>
         <ImplyJsonSchemas>true</ImplyJsonSchemas>
         <IsGroupedByResource>false</IsGroupedByResource>
+        <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
         <TemplateName>2012 Style</TemplateName>
@@ -2721,27 +2783,27 @@
         <HelpFileName></HelpFileName>
       </HelpCompiler>
       <RuleEngine>
-        <Rules Caption="" IsReadOnly="false" MatchType="All" Id="root">
+        <Rules MatchType="All" Caption="" IsReadOnly="false" Id="root">
           <Rules>
-            <RuleGroup Caption="" IsReadOnly="false" MatchType="All" Id="custom">
+            <RuleGroup MatchType="All" Caption="" IsReadOnly="false" Id="custom">
               <Rules>
-                <Rule Caption="Legacy Build Flag Filter" IsReadOnly="false" MatchType="Any" Id="079bc221-bc9c-4a60-afe2-2a8b88c51594">
+                <Rule MatchType="Any" Caption="Legacy Build Flag Filter" IsReadOnly="false" Id="079bc221-bc9c-4a60-afe2-2a8b88c51594">
                   <Conditions>
-                    <RuleCondition Caption="Legacy Build Flag Selections" IsReadOnly="false" BuildFlagMatchType="Any" Id="5a9c9ee2-c05a-4d7f-9ec8-7352f04b59c6" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="Any" Caption="Legacy Build Flag Selections" IsReadOnly="false" Id="5a9c9ee2-c05a-4d7f-9ec8-7352f04b59c6" Designer="BUILDFLAGS">
                       <BuildFlags>{4AAE0FD4-7313-4FEE-A25F-0785B885F736},{4600E2D0-8650-47E0-9DE2-E05D88B0BBB1}</BuildFlags>
                     </RuleCondition>
-                    <RuleCondition Caption="Include content that has no Flags applied" IsReadOnly="false" BuildFlagMatchType="NoCustom" Id="cd8baabf-5017-4987-ba3e-3f3a06b36196" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="NoCustom" Caption="Include content that has no Flags applied" IsReadOnly="false" Id="cd8baabf-5017-4987-ba3e-3f3a06b36196" Designer="BUILDFLAGS">
                       <BuildFlags></BuildFlags>
                     </RuleCondition>
                   </Conditions>
                 </Rule>
               </Rules>
             </RuleGroup>
-            <RuleGroup Caption="" IsReadOnly="false" MatchType="All" Id="standard">
+            <RuleGroup MatchType="All" Caption="" IsReadOnly="false" Id="standard">
               <Rules>
-                <Rule Caption="" IsReadOnly="false" MatchType="All" Id="outputtype">
+                <Rule MatchType="All" Caption="" IsReadOnly="false" Id="outputtype">
                   <Conditions>
-                    <RuleCondition Caption="" IsReadOnly="false" BuildFlagMatchType="None" Id="73e56c19-360e-4af4-ad23-1a9a9b0b8d3c" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="None" Caption="" IsReadOnly="false" Id="73e56c19-360e-4af4-ad23-1a9a9b0b8d3c" Designer="BUILDFLAGS">
                       <BuildFlags>{46CEF21D-3301-4517-A875-A0906828390E}</BuildFlags>
                     </RuleCondition>
                   </Conditions>
@@ -2779,11 +2841,17 @@
         <GoogleAnalyticsId></GoogleAnalyticsId>
         <IsOtherHeadContentEnabled>false</IsOtherHeadContentEnabled>
         <OtherHeadContent></OtherHeadContent>
+        <CanonicalLinkBaseUrl></CanonicalLinkBaseUrl>
+        <GenerateCanonicalLinkAuto>false</GenerateCanonicalLinkAuto>
       </OtherFiles>
+      <VersionsAndEditions>
+        <EditionId></EditionId>
+      </VersionsAndEditions>
       <Publishing />
       <OutputDirectory></OutputDirectory>
     </ProjectProfile>
     <ProjectProfile Id="{F519CA1C-8A93-4AB9-84EC-A7D54B0F379B}" Name="GettingStarted" Type="Innovasys.ContentAuthoring.Booklets.BookletProfile" Assembly="Innovasys.ContentAuthoring.Booklets">
+      <GenerateSiteMap>false</GenerateSiteMap>
       <StripMetadata>true</StripMetadata>
       <ClearOutputDirectoryBeforeBuild>true</ClearOutputDirectoryBeforeBuild>
       <OutputFileExtension>.html</OutputFileExtension>
@@ -3170,6 +3238,10 @@
         <UseSqlServerDataTypeNames>true</UseSqlServerDataTypeNames>
       </Database>
       <Xsd>
+        <TemplateName>2012 Style</TemplateName>
+        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
+        <SourceContentUsage>Merge</SourceContentUsage>
+        <UseSourceContent>true</UseSourceContent>
         <IncludeOverview>true</IncludeOverview>
         <IncludeOverviewReferencedChildren>false</IncludeOverviewReferencedChildren>
         <OverviewLevels>5</OverviewLevels>
@@ -3183,10 +3255,6 @@
         <DiagramItemMaxRecurse>3</DiagramItemMaxRecurse>
         <GenerateDiagrams>true</GenerateDiagrams>
         <IsOverrideTemplateDiagramStyleEnabled>false</IsOverrideTemplateDiagramStyleEnabled>
-        <TemplateName>2012 Style</TemplateName>
-        <IncludeBreadcrumbs>true</IncludeBreadcrumbs>
-        <SourceContentUsage>Merge</SourceContentUsage>
-        <UseSourceContent>true</UseSourceContent>
       </Xsd>
       <Filters />
       <WebService>
@@ -3200,6 +3268,7 @@
         <IsSampleDataColorized>true</IsSampleDataColorized>
         <ImplyJsonSchemas>true</ImplyJsonSchemas>
         <IsGroupedByResource>false</IsGroupedByResource>
+        <GroupOperations>false</GroupOperations>
         <IncludeFullResourceUriInOperationPages>true</IncludeFullResourceUriInOperationPages>
         <UseAbsolutePathForResourcePaths>true</UseAbsolutePathForResourcePaths>
         <TemplateName>2012 Style</TemplateName>
@@ -3261,13 +3330,13 @@
         <HelpFileName></HelpFileName>
       </HelpCompiler>
       <RuleEngine>
-        <Rules Caption="" IsReadOnly="false" MatchType="All" Id="root">
+        <Rules MatchType="All" Caption="" IsReadOnly="false" Id="root">
           <Rules>
-            <RuleGroup Caption="" IsReadOnly="false" MatchType="All" Id="standard">
+            <RuleGroup MatchType="All" Caption="" IsReadOnly="false" Id="standard">
               <Rules>
-                <Rule Caption="" IsReadOnly="false" MatchType="All" Id="outputtype">
+                <Rule MatchType="All" Caption="" IsReadOnly="false" Id="outputtype">
                   <Conditions>
-                    <RuleCondition Caption="" IsReadOnly="false" BuildFlagMatchType="None" Id="f1c4b1e5-daa4-43b5-a33b-b64d9e2a883b" Designer="BUILDFLAGS">
+                    <RuleCondition BuildFlagMatchType="None" Caption="" IsReadOnly="false" Id="f1c4b1e5-daa4-43b5-a33b-b64d9e2a883b" Designer="BUILDFLAGS">
                       <BuildFlags>{4AAE0FD4-7313-4FEE-A25F-0785B885F736}</BuildFlags>
                     </RuleCondition>
                   </Conditions>
@@ -3305,7 +3374,12 @@
         <GoogleAnalyticsId></GoogleAnalyticsId>
         <IsOtherHeadContentEnabled>false</IsOtherHeadContentEnabled>
         <OtherHeadContent></OtherHeadContent>
+        <CanonicalLinkBaseUrl></CanonicalLinkBaseUrl>
+        <GenerateCanonicalLinkAuto>false</GenerateCanonicalLinkAuto>
       </OtherFiles>
+      <VersionsAndEditions>
+        <EditionId></EditionId>
+      </VersionsAndEditions>
       <Publishing />
       <OutputDirectory></OutputDirectory>
       <BookletFileName>build\GettingStarted.pdf</BookletFileName>
