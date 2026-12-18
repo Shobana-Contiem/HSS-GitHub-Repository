@@ -1,1 +1,37 @@
-{}
+{
+  "\\Testcase Id 13143.dxp": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\projectdata\\glossary.xml": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\stylesheets\\customstyles.css": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\projectdata\\tasks.xml": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\projectdata\\tableofcontents.xml": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\topicdata\\b0d73700-e022-4b83-b8f0-728e12bd87ec.xml": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  },
+  "\\topicdata\\a1461a75-571e-4f7e-bd30-e960de758190.xml": {
+    "O": "SHOBANA-LT01",
+    "D": "2026-12-18T12:24:10.5737949Z",
+    "B": "main"
+  }
+}
