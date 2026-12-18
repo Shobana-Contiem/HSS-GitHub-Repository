@@ -1,5 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <ApplicationWorkspace>
-  <RecentItems />
+  <RecentItems>
+    <RecentItem Key="{488C8E6E-E0D3-4ACC-8A18-657DD4CBA028}.-" IsPinned="false" Type="Innovasys.ContentAuthoring.Topics.RecentTopic" Assembly="Innovasys.ContentAuthoring.Topics">
+      <HandlerName>TOPICS</HandlerName>
+      <Category>Topics</Category>
+    </RecentItem>
+    <RecentItem Key="{D97B1BD3-CD76-4572-9D14-6BB6C04457F8}.-" IsPinned="false" Type="Innovasys.ContentAuthoring.Topics.RecentTopic" Assembly="Innovasys.ContentAuthoring.Topics">
+      <HandlerName>TOPICS</HandlerName>
+      <Category>Topics</Category>
+    </RecentItem>
+  </RecentItems>
   <ProjectProfileApplicationPlugin DesignTimeProjectProfile="7be0dee9-592e-4a3d-a986-6c7e50c06ffa" DesignTimeProjectLocale="-" />
 </ApplicationWorkspace>
